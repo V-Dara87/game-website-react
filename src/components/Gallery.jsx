@@ -11,7 +11,7 @@ const STICKERS = [
 
 function Gallery() {
   return (
-    <section id="gallery" className="bg-green-950 py-16 px-6 text-center">
+    <section className="bg-green-950 py-16 px-6 pt-24 text-center">
       <h2 className="text-6xl font-bold text-yellow-500 mb-12">Gallery</h2>
 
       <div className="max-w-6xl mx-auto space-y-12">

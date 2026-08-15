@@ -54,7 +54,7 @@ function RoadmapCard({ item }) {
 
 function Download() {
   return (
-    <section id="download" className="bg-green-900 py-16 px-6 text-center">
+    <section className="bg-green-900 py-16 px-6 pt-24 text-center">
       <h2 className="text-6xl font-bold text-yellow-500 mb-6">Download</h2>
       <p className="text-gray-200 max-w-2xl mx-auto mb-12 text-lg">
         Project Antho is currently in active development. Wishlist us on Steam to be notified

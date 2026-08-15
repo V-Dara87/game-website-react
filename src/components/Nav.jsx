@@ -1,19 +1,22 @@
 import { useState } from 'react'
+import { Link, NavLink } from 'react-router-dom'
 
 const NAV_LINKS = [
-  { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About' },
-  { href: '#gallery', label: 'Gallery' },
-  { href: '#download', label: 'Download' },
-  { href: '#contact', label: 'Contact' },
+  { to: '/', label: 'Home' },
+  { to: '/about', label: 'About' },
+  { to: '/gallery', label: 'Gallery' },
+  { to: '/download', label: 'Download' },
+  { to: '/contact', label: 'Contact' },
 ]
 
 function Nav() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   return (
-    <nav className="flex items-center justify-between px-6 py-4 bg-green-950 shadow relative">
-      <div className="text-3xl font-bold text-yellow-500">Project Antho</div>
+    <nav className="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-green-950 shadow">
+      <Link to="/" className="text-3xl font-bold text-yellow-500">
+        Project Antho
+      </Link>
 
       <button
         id="menu-btn"
@@ -27,33 +30,43 @@ function Nav() {
 
       <ul className="hidden md:flex gap-6">
         {NAV_LINKS.map((link) => (
-          <li key={link.href}>
-            <a
-              href={link.href}
-              className="text-yellow-500 hover:text-yellow-600 transition-colors duration-200"
+          <li key={link.to}>
+            <NavLink
+              to={link.to}
+              end={link.to === '/'}
+              className={({ isActive }) =>
+                `transition-colors duration-200 ${
+                  isActive
+                    ? 'text-yellow-600 font-bold border-b-2 border-yellow-500'
+                    : 'text-yellow-500 hover:text-yellow-600'
+                }`
+              }
             >
               {link.label}
-            </a>
+            </NavLink>
           </li>
         ))}
       </ul>
 
       {/* Mobile dropdown menu */}
       {menuOpen && (
-        <ul className="md:hidden flex flex-col gap-0 absolute top-full left-0 w-full bg-green-950 shadow-lg z-50 border-t border-yellow-500/30">
+        <ul className="md:hidden flex flex-col gap-0 absolute top-full left-0 w-full bg-green-950 shadow-lg border-t border-yellow-500/30">
           {NAV_LINKS.map((link, index) => (
-            <li key={link.href}>
-              <a
-                href={link.href}
+            <li key={link.to}>
+              <NavLink
+                to={link.to}
+                end={link.to === '/'}
                 onClick={() => setMenuOpen(false)}
-                className={`mobile-link block px-6 py-4 text-yellow-500 hover:bg-green-900 hover:text-yellow-600 transition-colors duration-200 ${
-                  index !== NAV_LINKS.length - 1
-                    ? 'border-b border-yellow-500/20'
-                    : ''
-                }`}
+                className={({ isActive }) =>
+                  `mobile-link block px-6 py-4 transition-colors duration-200 ${
+                    isActive
+                      ? 'bg-green-900 text-yellow-600 font-bold'
+                      : 'text-yellow-500 hover:bg-green-900 hover:text-yellow-600'
+                  } ${index !== NAV_LINKS.length - 1 ? 'border-b border-yellow-500/20' : ''}`
+                }
               >
                 {link.label}
-              </a>
+              </NavLink>
             </li>
           ))}
         </ul>

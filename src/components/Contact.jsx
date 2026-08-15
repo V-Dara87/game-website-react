@@ -7,7 +7,7 @@ const SOCIAL_LINKS = [
 
 function Contact() {
   return (
-    <section id="contact" className="bg-green-950 py-16 px-6 text-center">
+    <section className="bg-green-950 py-16 px-6 pt-24 text-center">
       <h2 className="text-6xl font-bold text-yellow-500 mb-6">Contact</h2>
       <p className="text-gray-200 max-w-2xl mx-auto mb-10 text-lg">
         Got questions, feedback, or just want to say hi? Reach out through any of the channels

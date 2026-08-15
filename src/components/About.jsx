@@ -108,7 +108,7 @@ function InfoCard({ card }) {
 
 function About() {
   return (
-    <section id="about" className="bg-green-900 text-center py-16 px-6">
+    <section className="bg-green-900 text-center py-16 px-6 pt-24">
       <h2 className="text-6xl font-bold text-yellow-500 mb-12">About</h2>
 
       <ScrollingBanner text="Welcome to Project Antho!" />

@@ -1,9 +1,8 @@
+import { Link } from 'react-router-dom'
+
 function Hero() {
   return (
-    <section
-      id="home"
-      className="relative min-h-screen flex flex-col justify-center items-center text-center overflow-hidden px-6"
-    >
+    <section className="relative min-h-screen flex flex-col justify-center items-center text-center overflow-hidden px-6 pt-20">
       <video
         autoPlay
         loop
@@ -36,12 +35,12 @@ function Hero() {
           >
             Follow us on TikTok
           </a>
-          <a
-            href="#about"
+          <Link
+            to="/about"
             className="inline-block bg-transparent text-yellow-500 border-2 border-yellow-500 font-bold py-3 px-8 rounded-full hover:bg-yellow-500 hover:text-green-950 shadow-lg transform hover:-translate-y-0.5 transition-all duration-300"
           >
             Learn More
-          </a>
+          </Link>
         </div>
       </div>
     </section>
