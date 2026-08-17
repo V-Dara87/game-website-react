@@ -43,7 +43,7 @@ function SignUp() {
       <div className="w-full max-w-sm bg-green-900/30 border border-yellow-500/30 rounded-xl p-8">
         <h1 className="text-3xl font-bold text-yellow-500 mb-2 text-center">Sign Up</h1>
         <p className="text-gray-400 text-sm text-center mb-6">
-          Get emailed the moment a new announcement drops.
+          Create an account to stay in the loop.
         </p>
 
         {error && (

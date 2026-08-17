@@ -26,7 +26,7 @@ function Layout({ children }) {
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/project-antho-react">
       <AuthProvider>
         <Routes>
           <Route

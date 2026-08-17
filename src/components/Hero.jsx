@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 
+const BASE = import.meta.env.BASE_URL
+
 function Hero() {
   return (
     <section className="relative min-h-screen flex flex-col justify-center items-center text-center overflow-hidden px-6 pt-20">
@@ -9,17 +11,14 @@ function Hero() {
         muted
         playsInline
         preload="metadata"
-        poster="/Images/VideoPoster.png"
+        poster={`${BASE}Images/VideoPoster.png`}
         className="absolute inset-0 w-full h-full object-cover z-0"
       >
-        <source src="/Video/WebsiteDemo1.mp4" type="video/mp4" />
+        <source src={`${BASE}Video/WebsiteDemo1.mp4`} type="video/mp4" />
         Your browser does not support the video tag.
       </video>
       <div className="absolute inset-0 bg-black/60 z-10"></div>
       <div className="relative z-20 max-w-4xl mx-auto flex flex-col items-center">
-        <p className="text-2xl font-bold text-yellow-500 mb-4 bg-green-900/80 border-2 border-yellow-500 inline-block p-2 rounded-lg backdrop-blur-sm">
-          Steam
-        </p>
         <h1 className="text-6xl md:text-8xl font-bold text-yellow-500 drop-shadow-lg tracking-wider">
           PROJECT ANTHO
         </h1>

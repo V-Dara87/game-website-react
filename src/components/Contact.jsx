@@ -1,8 +1,7 @@
+const BASE = import.meta.env.BASE_URL
+
 const SOCIAL_LINKS = [
   { href: 'https://www.tiktok.com/@tobymartinegamedev', label: 'TikTok' },
-  { href: 'https://x.com/', label: 'X (Twitter)' },
-  { href: 'https://www.youtube.com/', label: 'YouTube' },
-  { href: 'https://discord.com/', label: 'Discord' },
 ]
 
 function Contact() {
@@ -30,7 +29,7 @@ function Contact() {
 
       <div className="mt-12">
         <img
-          src="/Images/QRCode.png"
+          src={`${BASE}Images/Tiktok.png`}
           alt="Scan to follow Project Antho"
           className="w-40 h-40 mx-auto rounded-lg border-2 border-yellow-500 shadow-lg"
         />

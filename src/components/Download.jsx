@@ -57,20 +57,9 @@ function Download() {
     <section className="bg-green-900 py-16 px-6 pt-24 text-center">
       <h2 className="text-6xl font-bold text-yellow-500 mb-6">Download</h2>
       <p className="text-gray-200 max-w-2xl mx-auto mb-12 text-lg">
-        Project Antho is currently in active development. Wishlist us on Steam to be notified
-        the moment the demo drops!
+        Project Antho is currently in active development. Follow along on TikTok for the latest
+        progress and updates.
       </p>
-
-      <div className="flex justify-center mb-16">
-        <a
-          href="https://store.steampowered.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block bg-yellow-500 text-green-950 font-bold py-4 px-10 rounded-full hover:bg-yellow-600 shadow-lg transform hover:-translate-y-0.5 transition-all duration-300 text-lg"
-        >
-          Wishlist on Steam
-        </a>
-      </div>
 
       <div className="max-w-6xl mx-auto">
         <h3 className="text-2xl font-bold text-yellow-500 mb-8 tracking-wide uppercase">

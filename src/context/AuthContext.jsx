@@ -21,8 +21,14 @@ export function AuthProvider({ children }) {
   const [role, setRole] = useState(null) // "admin" | "subscriber" | null
   const [loading, setLoading] = useState(true)
 
-  // Creates the users/{uid} doc the first time someone signs in
+  // Creates the users/{uid} doc the first time someone signs in.
+  // We force a token refresh first — right after sign-up/sign-in, the
+  // Firestore SDK can briefly send requests before the new auth token
+  // has propagated, which Firestore rules see as request.auth == null
+  // and reject with "Missing or insufficient permissions".
   async function ensureUserDoc(user) {
+    await user.getIdToken(true)
+
     const userRef = doc(db, 'users', user.uid)
     const snap = await getDoc(userRef)
 
@@ -31,7 +37,6 @@ export function AuthProvider({ children }) {
         email: user.email,
         displayName: user.displayName || user.email.split('@')[0],
         role: 'subscriber',
-        subscribedToEmails: true,
         createdAt: serverTimestamp(),
       })
       return 'subscriber'

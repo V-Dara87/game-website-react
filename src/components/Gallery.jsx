@@ -1,12 +1,14 @@
+const BASE = import.meta.env.BASE_URL
+
 const GAMEPLAY_VIDEOS = [
-  { src: '/Video/WebsiteDemo1.mp4', label: 'Gameplay Preview 01' },
-  { src: '/Video/WebsiteDemo2.mp4', label: 'Gameplay Preview 02' },
+  { src: `${BASE}Video/WebsiteDemo1.mp4`, label: 'Gameplay Preview 01' },
+  { src: `${BASE}Video/WebsiteDemo2.mp4`, label: 'Gameplay Preview 02' },
 ]
 
 const STICKERS = [
-  { src: '/Images/Sticker1.png', alt: 'Game Asset Sticker 1', label: 'Asset Design 01' },
-  { src: '/Images/Sticker2.png', alt: 'Game Asset Sticker 2', label: 'Asset Design 02' },
-  { src: '/Images/Sticker3.png', alt: 'Game Asset Sticker 3', label: 'Asset Design 03' },
+  { src: `${BASE}Images/Sticker1.png`, alt: 'Game Asset Sticker 1', label: 'Asset Design 01' },
+  { src: `${BASE}Images/Sticker2.png`, alt: 'Game Asset Sticker 2', label: 'Asset Design 02' },
+  { src: `${BASE}Images/Sticker3.png`, alt: 'Game Asset Sticker 3', label: 'Asset Design 03' },
 ]
 
 function Gallery() {
