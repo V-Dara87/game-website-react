@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://V-Dara87.github.io/project-antho-react",
+  "homepage": "https://V-Dara87.github.io/game-website-react",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
