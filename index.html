@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/game-website-react/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Project Antho</title>
+    <script>
+      // Restores the real path after the 404.html redirect trick,
+      // so client-side routing (React Router) works on GitHub Pages
+      // for direct visits/refreshes to routes like /about.
+      (function () {
+        var redirect = sessionStorage.redirect
+        delete sessionStorage.redirect
+        if (redirect && redirect !== location.href) {
+          history.replaceState(null, null, redirect)
+        }
+      })()
+    </script>
+    <script type="module" crossorigin src="/game-website-react/assets/index-DmcVvkxv.js"></script>
+    <link rel="stylesheet" crossorigin href="/game-website-react/assets/index-DN9o8MWB.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
