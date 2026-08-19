@@ -65,6 +65,11 @@ function Login() {
             required
             className="bg-green-950 border border-yellow-500/30 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-yellow-500"
           />
+          <div className="text-right -mt-2">
+            <Link to="/forgot-password" className="text-yellow-500/80 hover:text-yellow-500 text-sm">
+              Forgot password?
+            </Link>
+          </div>
           <button
             type="submit"
             disabled={submitting}

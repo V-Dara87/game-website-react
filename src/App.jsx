@@ -12,6 +12,7 @@ import Contact from './components/Contact'
 import Announcements from './pages/Announcements'
 import Login from './pages/Login'
 import SignUp from './pages/SignUp'
+import ForgotPassword from './pages/ForgotPassword'
 import AdminDashboard from './pages/AdminDashboard'
 
 function Layout({ children }) {
@@ -45,6 +46,7 @@ function App() {
           <Route path="/announcements" element={<Layout><Announcements /></Layout>} />
           <Route path="/login" element={<Layout><Login /></Layout>} />
           <Route path="/signup" element={<Layout><SignUp /></Layout>} />
+          <Route path="/forgot-password" element={<Layout><ForgotPassword /></Layout>} />
           <Route
             path="/admin"
             element={
